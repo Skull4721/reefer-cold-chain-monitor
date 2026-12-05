@@ -1,0 +1,3 @@
+bucket = "REPLACE-with-state-bucket-from-bootstrap-output"
+key    = "reefer-cold-chain/dev/terraform.tfstate"
+region = "us-east-1"

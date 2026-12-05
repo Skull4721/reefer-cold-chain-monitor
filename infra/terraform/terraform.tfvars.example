@@ -1,0 +1,6 @@
+environment        = "dev"
+region             = "us-east-1"
+alert_email        = "you@example.com"
+# alert_sms_number = "+16055551234"
+temp_grace_minutes = 10
+door_grace_minutes = 15
